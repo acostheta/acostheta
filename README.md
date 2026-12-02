@@ -1,6 +1,6 @@
 ### Hola, soy Luis 👋
 
-Soy Desarrollador Móvil, actualmente trabajo en [Progrese](hhttps://www.facebook.com/progreseconsultoria/?locale=es_LA) y estoy a la búsqueda de desarrollar proyectos interesantes y divertidos.
+Soy desarrollador de apps multiplataforma y estoy en búsqueda de nuevos proyectos y desafíos.
 
 - 📲 Actualmente trabajo en desarrollo móvil con Flutter.
 - 📋 Tengo formación en Gestión de Proyectos (Project Manager Specialist).
